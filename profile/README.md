@@ -46,6 +46,7 @@ Your users connect their accounts through hosted connect links (with your brand 
 | CLI | `npm install -g @apiwings/cli` | [apiwings-cli](https://github.com/apiwings/apiwings-cli) |
 | MCP server | hosted at `https://mcp.apiwings.com/mcp`, or `npx -y @apiwings/mcp` | [apiwings-mcp](https://github.com/apiwings/apiwings-mcp) |
 | OpenAPI 3.1 spec | [api.apiwings.com/v1/openapi.json](https://api.apiwings.com/v1/openapi.json) | [apiwings-openapi](https://github.com/apiwings/apiwings-openapi) |
+| Examples | Next.js SaaS, webhooks, Python, AI agent with MCP | [apiwings-examples](https://github.com/apiwings/apiwings-examples) |
 
 Any other language works with plain HTTP, or with a client generated from the OpenAPI spec. The [home page](https://apiwings.com) shows the same request in cURL, JavaScript, TypeScript, Python, Go, PHP, Ruby, Java and C#.
 

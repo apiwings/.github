@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with your account or the hosted API
+    url: mailto:support@apiwings.com
+    about: Failed posts, connections, billing or keys. Include the request_id. Issues are public, so never paste keys here.
+  - name: Report a security vulnerability
+    url: https://github.com/apiwings/.github/blob/main/SECURITY.md
+    about: Please report it privately, not in a public issue.
+  - name: Documentation
+    url: https://apiwings.com/docs
+    about: Quickstart, API reference and network guides.
